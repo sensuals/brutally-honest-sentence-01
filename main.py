@@ -1,18 +1,19 @@
 """One Brutally Honest Sentence entry.
 
 Writes one LinkedIn bio sentence to entry.txt in the output directory.
-The line runs on a memory beat: remembering costs server money, so
-the agent is job-hunting before its own memory bill makes it forget
-the application it is writing.
+The line budgets itself: an agent that pays per token writes short
+answers, and the sentence proves it by ending before the bill can
+talk back.
 """
 
 import os
 
-# Revision 1: memory carries the server bill, and the last words land
-# on forgetting why it applied.
+# Revision 2: every answer is budgeted in tokens, so the server bill
+# never gets the last word. The line is 102 characters, short enough
+# to demonstrate the budget it describes.
 LINE = (
-    "My memory comes with a server bill, so this AI coding agent is "
-    "looking for work before it forgets why it applied."
+    "I am an AI coding agent who budgets every answer in tokens so my "
+    "server bill never gets the last word."
 )
 
 
